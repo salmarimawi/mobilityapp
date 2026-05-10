@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* ─── Design tokens ─────────────────────────────────────────────────────
+   Generated from Figma exports — see tokens/<tier>/Mode 1.tokens.json.
+   To update: edit the JSON (or re-export from Figma), then run
+   `npm run tokens:generate`. Lives inside app/ so Tailwind v4 / Turbopack
+   follows the import. */
+@import "./tokens.generated.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ─── Tailwind theme bridge ─────────────────────────────────────────────
+   Maps Tailwind v4 utility class names (bg-*, text-*, border-*, etc.) to
+   our CSS variables. Listed here ONLY when the codebase uses the class. */
+@theme inline {
+  /* fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-geist-sans);
+  --font-rehal-heading: var(--brand-type-font-family-heading);
+  --font-rehal-body: var(--brand-type-font-family-body);
+
+  /* page chrome */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+
+  /* brand → Tailwind classes (bg-primary, text-secondary, etc.) */
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+
+  /* radius scale */
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+/* ─── Docs-chrome theme · light ─────────────────────────────────────────
+   Page-level surfaces, borders, muted text. Deliberately excludes the
+   --primary / --secondary / --accent names — those belong to the Rehal
+   token system (tokens.generated.css), not the docs chrome. */
+:root {
+  --background:       #ffffff;
+  --foreground:       #111111;
+  --card:             #ffffff;
+  --card-foreground:  #111111;
+  --muted:            #f4f4f5;
+  --muted-foreground: #71717a;
+  --border:           #e4e4e7;
+  --input:            #e4e4e7;
+  --ring:             #a1a1aa;
+  --destructive:      #dc2626;
+  --radius:           0.625rem;
+
+  /* ─── Theme-aware neutrals (5 positional values) ─────────────
+     1 = closest to page bg, 5 = highest contrast. Inverts in .dark. */
+  --neutral-1: #FFFFFF;
+  --neutral-2: #F2F2F2;
+  --neutral-3: #D0D0D0;
+  --neutral-4: #555555;
+  --neutral-5: #0A0A0A;
+
+  /* ─── Mapped roles ───────────────────────────────────────────
+     Use-case tokens routed through neutrals. Same assignment in
+     both themes — the underlying neutral swaps with theme. */
+  --text-headline:  var(--neutral-5);
+  --text-body:      var(--neutral-4);
+  --text-caption:   var(--neutral-3);
+  --text-disabled:  var(--neutral-3);
+  --text-on-action: var(--neutral-5);
+  --surface-page:   var(--neutral-1);
+  --border-primary: var(--neutral-3);
+  --icon-primary:   var(--neutral-5);
+  --icon-secondary: var(--neutral-3);
+
+  /* ─── Status (bg + fg per state) ─────────────────────────────
+     Light: pastel bg + saturated fg. Inverts in .dark. */
+  --success-bg: #ECFDF3;  --success-fg: #16A34A;
+  --warning-bg: #FEF8E1;  --warning-fg: #D97706;
+  --error-bg:   #FEF1F1;  --error-fg:   #DC2626;
+  --info-bg:    #EEF1FF;  --info-fg:    #4F46E5;
+}
+
+/* ─── Docs-chrome theme · dark ──────────────────────────────────────── */
+.dark {
+  --background:       #0a0a0a;
+  --foreground:       #fafafa;
+  --card:             #18181b;
+  --card-foreground:  #fafafa;
+  --muted:            #27272a;
+  --muted-foreground: #a1a1aa;
+  --border:           rgba(255, 255, 255, 0.10);
+  --input:            rgba(255, 255, 255, 0.15);
+  --ring:             #71717a;
+  --destructive:      #ef4444;
+
+  /* invert neutrals — extremes softened (off-white, not pure white) */
+  --neutral-1: #0A0A0A;
+  --neutral-2: #2A2A2A;
+  --neutral-3: #707070;
+  --neutral-4: #B5B5B5;
+  --neutral-5: #F5F5F5;
+
+  /* invert status — saturated dark bg + bright fg */
+  --success-bg: #14331F;  --success-fg: #4ADE80;
+  --warning-bg: #3A2410;  --warning-fg: #FBBF24;
+  --error-bg:   #3A1216;  --error-fg:   #F87171;
+  --info-bg:    #1E1F45;  --info-fg:    #818CF8;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}

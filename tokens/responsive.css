@@ -1,0 +1,37 @@
+/* GENERATED · tier RESPONSIVE · regenerate with: npm run tokens:generate */
+
+:root {
+  --leading-body-lg: 1.25rem;  /* responsive/line hight/body/lg */
+  --leading-body-md: 1.25rem;  /* responsive/line hight/body/md */
+  --leading-body-sm: 1rem;  /* responsive/line hight/body/sm */
+  --leading-heading-h1: 2.5rem;  /* responsive/line hight/heading/h1 */
+  --leading-heading-h2: 2.25rem;  /* responsive/line hight/heading/h2 */
+  --leading-heading-h3: 1.75rem;  /* responsive/line hight/heading/h3 */
+  --leading-heading-h4: 1.375rem;  /* responsive/line hight/heading/h4 */
+  --leading-heading-h5: 1.125rem;  /* responsive/line hight/heading/h5 */
+  --text-body-lg: 1rem;  /* responsive/fontsize/body/lg */
+  --text-body-md: 0.875rem;  /* responsive/fontsize/body/md */
+  --text-body-sm: 0.75rem;  /* responsive/fontsize/body/sm */
+  --text-heading-h1: 1.75rem;  /* responsive/fontsize/heading/h1 */
+  --text-heading-h2: 1.5rem;  /* responsive/fontsize/heading/h2 */
+  --text-heading-h3: 1.25rem;  /* responsive/fontsize/heading/h3 */
+  --text-heading-h4: 1rem;  /* responsive/fontsize/heading/h4 */
+  --text-heading-h5: 0.875rem;  /* responsive/fontsize/heading/h5 */
+  --paragraph-body-lg: 1rem;  /* responsive/paraghraph spacing/body/lg */
+  --paragraph-body-md: 0.75rem;  /* responsive/paraghraph spacing/body/md */
+  --paragraph-body-sm: 0.75rem;  /* responsive/paraghraph spacing/body/sm */
+  --paragraph-heading-h1: 1.75rem;  /* responsive/paraghraph spacing/heading/h1 */
+  --paragraph-heading-h2: 1.5rem;  /* responsive/paraghraph spacing/heading/h2 */
+  --paragraph-heading-h3: 1.25rem;  /* responsive/paraghraph spacing/heading/h3 */
+  --paragraph-heading-h4: 1rem;  /* responsive/paraghraph spacing/heading/h4 */
+  --paragraph-heading-h5: 0.75rem;  /* responsive/paraghraph spacing/heading/h5 */
+  --space-3xs: var(--scale-50);  /* responsive/spacing/3xs */
+  --space-2xs: var(--scale-100);  /* responsive/spacing/2xs */
+  --space-xs: var(--scale-200);  /* responsive/spacing/xs */
+  --space-sm: var(--scale-300);  /* responsive/spacing/sm */
+  --space-md: var(--scale-400);  /* responsive/spacing/md */
+  --space-lg: var(--scale-600);  /* responsive/spacing/lg */
+  --space-xl: var(--scale-800);  /* responsive/spacing/xl */
+  --space-2xl: var(--scale-1200);  /* responsive/spacing/2xl */
+  --space-3xl: var(--scale-1600);  /* responsive/spacing/3xl */
+}

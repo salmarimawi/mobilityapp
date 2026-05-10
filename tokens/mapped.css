@@ -1,0 +1,45 @@
+/* GENERATED · tier MAPPED · regenerate with: npm run tokens:generate */
+
+:root {
+  --text-headline: var(--neutral-white);  /* mapped/text/headings */
+  --text-on-secondary-action: var(--neutral-300);  /* mapped/text/on-secodary-action */
+  --text-body: var(--neutral-200);  /* mapped/text/body 2 */
+  --text-caption: var(--neutral-100);  /* mapped/text/body 3 */
+  --text-action: var(--primary);  /* mapped/text/action */
+  --text-action-hover: var(--primary-600);  /* mapped/text/action-hover */
+  --text-disabled: var(--neutral-400);  /* mapped/text/disabled */
+  --text-information: var(--secondary-300);  /* mapped/text/information */
+  --text-success: var(--success);  /* mapped/text/success */
+  --text-warning: var(--warning);  /* mapped/text/warning */
+  --text-error: var(--error);  /* mapped/text/error */
+  --text-on-action: var(--neutral);  /* mapped/text/on-action */
+  --text-on-disabled: var(--neutral-200);  /* mapped/text/on-disbaled */
+  --text-status: var(--secondary);  /* mapped/text/status */
+  --surface-page: var(--neutral-600);  /* mapped/surface/page */
+  --surface-primary: var(--neutral-550);  /* mapped/surface/primary */
+  --surface-secondary: var(--neutral-450);  /* mapped/surface/secondary */
+  --surface-tertiary-1: var(--secondary);  /* mapped/surface/Tertiary-1 */
+  --surface-tertiary-2: var(--primary);  /* mapped/surface/Tertiary-2 */
+  --surface-success: var(--success-100);  /* mapped/surface/success */
+  --surface-disabled: var(--neutral-100);  /* mapped/surface/disabled */
+  --surface-error: var(--error-100);  /* mapped/surface/error */
+  --surface-warning: var(--warning-100);  /* mapped/surface/warning */
+  --surface-information: var(--info-750);  /* mapped/surface/information */
+  --surface-action: var(--primary);  /* mapped/surface/action */
+  --surface-action-pressed: var(--yellow-650);  /* mapped/surface/action-pressed */
+  --surface-secondary-action: var(--neutral-450);  /* mapped/surface/secodary-action */
+  --surface-secondary-action-pressed: var(--gray-700);  /* mapped/surface/secodary-action-pressed */
+  --surface-card-sky: var(--accent-sky);  /* mapped/surface/card-sky */
+  --surface-card-pink: var(--accent-pink);  /* mapped/surface/card-pink */
+  --surface-card-lime: var(--accent-lime);  /* mapped/surface/card-lime */
+  --surface-card-mint: var(--accent-mint);  /* mapped/surface/card-mint */
+  --icon-primary: var(--neutral-300);  /* mapped/icon/primary */
+  --icon-secondary: var(--neutral-600);  /* mapped/icon/secondary */
+  --icon-information: var(--secondary-300);  /* mapped/icon/information */
+  --icon-success: var(--success);  /* mapped/icon/success */
+  --icon-warning: var(--warning);  /* mapped/icon/warning */
+  --icon-error: var(--error);  /* mapped/icon/error */
+  --border-primary: var(--neutral-450);  /* mapped/border/primary */
+  --border-secondary-action: var(--neutral-450);  /* mapped/border/secondary-action */
+  --border-secondary-action-selected: var(--neutral-300);  /* mapped/border/secondary-action-selected */
+}

@@ -1,0 +1,272 @@
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Rehal · Design Tokens
+   GENERATED FILE — do not edit by hand.
+   Source: tokens/<tier>/Mode 1.tokens.json (W3C DTCG export from Figma)
+   Regenerate with: npm run tokens:generate
+
+   Reading guide: each section below corresponds to a tier of the cascade.
+   Cleaner names, but the cascade is preserved — every line tells you what
+   the value points at, and the original Figma path is in the trailing
+   comment. Open this file and you can read it top-to-bottom.
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+/* ─── Foundations · raw values (palettes, scale, typography primitives) ─────────────────────────────────────────── */
+:root {
+  --accent-sky: #50B1FF;  /* brand/accent/sky */
+  --accent-lime: #A8E020;  /* brand/accent/lime */
+  --accent-mint: #29D8B2;  /* brand/accent/mint */
+  --accent-pink: #E06B9F;  /* brand/accent/pink */
+  --yellow-100: #FBF7E1;  /* brand/color/yellow/100 */
+  --yellow-200: #F8EFC3;  /* brand/color/yellow/200 */
+  --yellow-300: #F4E7A5;  /* brand/color/yellow/300 */
+  --yellow-400: #F1DF87;  /* brand/color/yellow/400 */
+  --yellow-500: #F1D53F;  /* brand/color/yellow/500 */
+  --yellow-600: #BEAC54;  /* brand/color/yellow/600 */
+  --yellow-650: #AA9947;  /* brand/color/yellow/650 */
+  --yellow-700: #8E813F;  /* brand/color/yellow/700 */
+  --yellow-800: #5F562A;  /* brand/color/yellow/800 */
+  --yellow-900: #2F2B15;  /* brand/color/yellow/900 */
+  --purple-100: #EBEBFC;  /* brand/color/purple/100 */
+  --purple-200: #D6D6F8;  /* brand/color/purple/200 */
+  --purple-300: #C2C2F5;  /* brand/color/purple/300 */
+  --purple-400: #AEAEF1;  /* brand/color/purple/400 */
+  --purple-500: #9999EE;  /* brand/color/purple/500 */
+  --purple-600: #7373B2;  /* brand/color/purple/600 */
+  --purple-700: #4C4C77;  /* brand/color/purple/700 */
+  --purple-750: #373746;  /* brand/color/purple/750 */
+  --purple-800: #26263B;  /* brand/color/purple/800 */
+  --purple-900: #171724;  /* brand/color/purple/900 */
+  --gray-100: #CAC9C8;  /* brand/color/gray/100 */
+  --gray-200: #ABA9A8;  /* brand/color/gray/200 */
+  --gray-300: #959392;  /* brand/color/gray/300 */
+  --gray-400: #575351;  /* brand/color/gray/400 */
+  --gray-450: #3E3E3E;  /* brand/color/gray/450 */
+  --gray-500: #2D2826;  /* brand/color/gray/500 */
+  --gray-550: #2C2A29;  /* brand/color/gray/550 */
+  --gray-600: #24201E;  /* brand/color/gray/600 */
+  --gray-700: #1B1817;  /* brand/color/gray/700 */
+  --gray-800: #12100F;  /* brand/color/gray/800 */
+  --gray-900: #090808;  /* brand/color/gray/900 */
+  --gray-white: #FFFFFF;  /* brand/color/gray/white */
+  --gray-black: #000000;  /* brand/color/gray/black */
+  --orange-100: #FEE9DA;  /* brand/color/orange/100 */
+  --orange-200: #FDD3B5;  /* brand/color/orange/200 */
+  --orange-300: #FDBD90;  /* brand/color/orange/300 */
+  --orange-400: #FCA76B;  /* brand/color/orange/400 */
+  --orange-500: #FB9146;  /* brand/color/orange/500 */
+  --orange-600: #C97438;  /* brand/color/orange/600 */
+  --orange-700: #97572A;  /* brand/color/orange/700 */
+  --orange-800: #643A1C;  /* brand/color/orange/800 */
+  --orange-900: #321D0E;  /* brand/color/orange/900 */
+  --green-100: #D8F9E5;  /* brand/color/green/100 */
+  --green-200: #B0F3CB;  /* brand/color/green/200 */
+  --green-300: #89ECB1;  /* brand/color/green/300 */
+  --green-400: #61E697;  /* brand/color/green/400 */
+  --green-500: #3AE07D;  /* brand/color/green/500 */
+  --green-600: #2EB364;  /* brand/color/green/600 */
+  --green-700: #23864B;  /* brand/color/green/700 */
+  --green-800: #175A32;  /* brand/color/green/800 */
+  --green-900: #0C2D19;  /* brand/color/green/900 */
+  --red-100: #FEE0E0;  /* brand/color/red/100 */
+  --red-200: #FEB7B7;  /* brand/color/red/200 */
+  --red-300: #FD7574;  /* brand/color/red/300 */
+  --red-400: #FE6060;  /* brand/color/red/400 */
+  --red-500: #FE3838;  /* brand/color/red/500 */
+  --red-600: #FD0800;  /* brand/color/red/600 */
+  --red-700: #B60400;  /* brand/color/red/700 */
+  --red-800: #750100;  /* brand/color/red/800 */
+  --red-900: #380000;  /* brand/color/red/900 */
+  --blue-100: #DFE1FD;  /* brand/color/blue/100 */
+  --blue-200: #B5B8FC;  /* brand/color/blue/200 */
+  --blue-300: #898BFF;  /* brand/color/blue/300 */
+  --blue-400: #7379FE;  /* brand/color/blue/400 */
+  --blue-500: #3B3DFF;  /* brand/color/blue/500 */
+  --blue-600: #0F09FE;  /* brand/color/blue/600 */
+  --blue-700: #0707B6;  /* brand/color/blue/700 */
+  --blue-800: #030378;  /* brand/color/blue/800 */
+  --blue-900: #000239;  /* brand/color/blue/900 */
+  --font-heading: Unbounded;  /* brand/type/font family/heading */
+  --font-body: outfit;  /* brand/type/font family/body */
+  --font-weight-semibold: semibold;  /* brand/type/font wight/semibold */
+  --font-weight-medium: medium;  /* brand/type/font wight/medium */
+  --font-weight-regular: regular;  /* brand/type/font wight/regular */
+  --scale-0: 0rem;  /* brand/scale/0 */
+  --scale-25: 0.0625rem;  /* brand/scale/25 */
+  --scale-50: 0.125rem;  /* brand/scale/50 */
+  --scale-100: 0.25rem;  /* brand/scale/100 */
+  --scale-200: 0.5rem;  /* brand/scale/200 */
+  --scale-300: 0.75rem;  /* brand/scale/300 */
+  --scale-400: 1rem;  /* brand/scale/400 */
+  --scale-500: 1.25rem;  /* brand/scale/500 */
+  --scale-600: 1.5rem;  /* brand/scale/600 */
+  --scale-700: 1.75rem;  /* brand/scale/700 */
+  --scale-800: 2rem;  /* brand/scale/800 */
+  --scale-900: 2.25rem;  /* brand/scale/900 */
+  --scale-1000: 2.5rem;  /* brand/scale/1000 */
+  --scale-1100: 2.75rem;  /* brand/scale/1100 */
+  --scale-1200: 3rem;  /* brand/scale/1200 */
+  --scale-1300: 3.25rem;  /* brand/scale/1300 */
+  --scale-1400: 3.5rem;  /* brand/scale/1400 */
+  --scale-1500: 3.75rem;  /* brand/scale/1500 */
+  --scale-1600: 4rem;  /* brand/scale/1600 */
+}
+
+/* ─── Alias · semantic role names that point at foundations ─────────────────────────────────────────── */
+:root {
+  --primary-100: var(--yellow-100);  /* alias/primary/100 */
+  --primary-200: var(--yellow-200);  /* alias/primary/200 */
+  --primary-300: var(--yellow-300);  /* alias/primary/300 */
+  --primary-400: var(--yellow-400);  /* alias/primary/400 */
+  --primary-600: var(--yellow-600);  /* alias/primary/600 */
+  --primary-650: var(--yellow-650);  /* alias/primary/650 */
+  --primary-700: var(--yellow-700);  /* alias/primary/700 */
+  --primary-800: var(--yellow-800);  /* alias/primary/800 */
+  --primary-900: var(--yellow-900);  /* alias/primary/900 */
+  --primary: var(--yellow-500);  /* alias/primary/default */
+  --secondary-100: var(--purple-100);  /* alias/secondary/100 */
+  --secondary-200: var(--purple-200);  /* alias/secondary/200 */
+  --secondary-300: var(--purple-300);  /* alias/secondary/300 */
+  --secondary-400: var(--purple-400);  /* alias/secondary/400 */
+  --secondary-600: var(--purple-600);  /* alias/secondary/600 */
+  --secondary-700: var(--purple-700);  /* alias/secondary/700 */
+  --secondary-750: var(--purple-750);  /* alias/secondary/750 */
+  --secondary-800: var(--purple-800);  /* alias/secondary/800 */
+  --secondary-900: var(--purple-900);  /* alias/secondary/900 */
+  --secondary: var(--purple-500);  /* alias/secondary/default */
+  --error-100: var(--red-100);  /* alias/error/100 */
+  --error-200: var(--red-200);  /* alias/error/200 */
+  --error-300: var(--red-300);  /* alias/error/300 */
+  --error-400: var(--red-400);  /* alias/error/400 */
+  --error-600: var(--red-600);  /* alias/error/600 */
+  --error-700: var(--red-700);  /* alias/error/700 */
+  --error-800: var(--red-800);  /* alias/error/800 */
+  --error-900: var(--red-900);  /* alias/error/900 */
+  --error: var(--red-500);  /* alias/error/default */
+  --success-100: var(--green-100);  /* alias/success/100 */
+  --success-200: var(--green-200);  /* alias/success/200 */
+  --success-300: var(--green-300);  /* alias/success/300 */
+  --success-400: var(--green-400);  /* alias/success/400 */
+  --success-600: var(--green-600);  /* alias/success/600 */
+  --success-700: var(--green-700);  /* alias/success/700 */
+  --success-800: var(--green-800);  /* alias/success/800 */
+  --success-900: var(--green-900);  /* alias/success/900 */
+  --success: var(--green-500);  /* alias/success/default */
+  --neutral-100: var(--gray-100);  /* alias/neutral/100 */
+  --neutral-200: var(--gray-200);  /* alias/neutral/200 */
+  --neutral-300: var(--gray-300);  /* alias/neutral/300 */
+  --neutral-400: var(--gray-400);  /* alias/neutral/400 */
+  --neutral-450: var(--gray-450);  /* alias/neutral/450 */
+  --neutral-550: var(--gray-550);  /* alias/neutral/550 */
+  --neutral-600: var(--gray-600);  /* alias/neutral/600 */
+  --neutral-700: var(--gray-700);  /* alias/neutral/700 */
+  --neutral-800: var(--gray-800);  /* alias/neutral/800 */
+  --neutral-900: var(--gray-900);  /* alias/neutral/900 */
+  --neutral: var(--gray-500);  /* alias/neutral/default */
+  --neutral-black: var(--gray-black);  /* alias/neutral/black */
+  --neutral-white: var(--gray-white);  /* alias/neutral/white */
+  --warning-100: var(--orange-100);  /* alias/warning/100 */
+  --warning-200: var(--orange-200);  /* alias/warning/200 */
+  --warning-300: var(--orange-300);  /* alias/warning/300 */
+  --warning-400: var(--orange-400);  /* alias/warning/400 */
+  --warning-600: var(--orange-600);  /* alias/warning/600 */
+  --warning-700: var(--orange-700);  /* alias/warning/700 */
+  --warning-800: var(--orange-800);  /* alias/warning/800 */
+  --warning-900: var(--orange-900);  /* alias/warning/900 */
+  --warning: var(--orange-500);  /* alias/warning/default */
+  --info-600: var(--purple-600);  /* alias/Info/600 */
+  --info-700: var(--purple-700);  /* alias/Info/700 */
+  --info-750: var(--purple-750);  /* alias/Info/750 */
+  --info-800: var(--purple-800);  /* alias/Info/800 */
+  --info-900: var(--purple-900);  /* alias/Info/900 */
+  --border-width-none: var(--scale-0);  /* alias/border width/none */
+  --border-width-sm: var(--scale-25);  /* alias/border width/sm */
+  --border-width-md: var(--scale-50);  /* alias/border width/md */
+  --border-width-lg: var(--scale-100);  /* alias/border width/lg */
+  --border-radius-none: var(--scale-0);  /* alias/border radius/none */
+  --border-radius-sm: var(--scale-400);  /* alias/border radius/sm */
+  --border-radius-md: var(--scale-600);  /* alias/border radius/md */
+  --border-radius-lg: var(--scale-1600);  /* alias/border radius/lg */
+}
+
+/* ─── Use-case · what designers and developers actually pick ─────────────────────────────────────────── */
+:root {
+  --text-headline: var(--neutral-white);  /* mapped/text/headings */
+  --text-on-secondary-action: var(--neutral-300);  /* mapped/text/on-secodary-action */
+  --text-body: var(--neutral-200);  /* mapped/text/body 2 */
+  --text-caption: var(--neutral-100);  /* mapped/text/body 3 */
+  --text-action: var(--primary);  /* mapped/text/action */
+  --text-action-hover: var(--primary-600);  /* mapped/text/action-hover */
+  --text-disabled: var(--neutral-400);  /* mapped/text/disabled */
+  --text-information: var(--secondary-300);  /* mapped/text/information */
+  --text-success: var(--success);  /* mapped/text/success */
+  --text-warning: var(--warning);  /* mapped/text/warning */
+  --text-error: var(--error);  /* mapped/text/error */
+  --text-on-action: var(--neutral);  /* mapped/text/on-action */
+  --text-on-disabled: var(--neutral-200);  /* mapped/text/on-disbaled */
+  --text-status: var(--secondary);  /* mapped/text/status */
+  --surface-page: var(--neutral-600);  /* mapped/surface/page */
+  --surface-primary: var(--neutral-550);  /* mapped/surface/primary */
+  --surface-secondary: var(--neutral-450);  /* mapped/surface/secondary */
+  --surface-tertiary-1: var(--secondary);  /* mapped/surface/Tertiary-1 */
+  --surface-tertiary-2: var(--primary);  /* mapped/surface/Tertiary-2 */
+  --surface-success: var(--success-100);  /* mapped/surface/success */
+  --surface-disabled: var(--neutral-100);  /* mapped/surface/disabled */
+  --surface-error: var(--error-100);  /* mapped/surface/error */
+  --surface-warning: var(--warning-100);  /* mapped/surface/warning */
+  --surface-information: var(--info-750);  /* mapped/surface/information */
+  --surface-action: var(--primary);  /* mapped/surface/action */
+  --surface-action-pressed: var(--yellow-650);  /* mapped/surface/action-pressed */
+  --surface-secondary-action: var(--neutral-450);  /* mapped/surface/secodary-action */
+  --surface-secondary-action-pressed: var(--gray-700);  /* mapped/surface/secodary-action-pressed */
+  --surface-card-sky: var(--accent-sky);  /* mapped/surface/card-sky */
+  --surface-card-pink: var(--accent-pink);  /* mapped/surface/card-pink */
+  --surface-card-lime: var(--accent-lime);  /* mapped/surface/card-lime */
+  --surface-card-mint: var(--accent-mint);  /* mapped/surface/card-mint */
+  --icon-primary: var(--neutral-300);  /* mapped/icon/primary */
+  --icon-secondary: var(--neutral-600);  /* mapped/icon/secondary */
+  --icon-information: var(--secondary-300);  /* mapped/icon/information */
+  --icon-success: var(--success);  /* mapped/icon/success */
+  --icon-warning: var(--warning);  /* mapped/icon/warning */
+  --icon-error: var(--error);  /* mapped/icon/error */
+  --border-primary: var(--neutral-450);  /* mapped/border/primary */
+  --border-secondary-action: var(--neutral-450);  /* mapped/border/secondary-action */
+  --border-secondary-action-selected: var(--neutral-300);  /* mapped/border/secondary-action-selected */
+}
+
+/* ─── Sizing · type scale, line-heights, spacing scale ─────────────────────────────────────────── */
+:root {
+  --leading-body-lg: 1.25rem;  /* responsive/line hight/body/lg */
+  --leading-body-md: 1.25rem;  /* responsive/line hight/body/md */
+  --leading-body-sm: 1rem;  /* responsive/line hight/body/sm */
+  --leading-heading-h1: 2.5rem;  /* responsive/line hight/heading/h1 */
+  --leading-heading-h2: 2.25rem;  /* responsive/line hight/heading/h2 */
+  --leading-heading-h3: 1.75rem;  /* responsive/line hight/heading/h3 */
+  --leading-heading-h4: 1.375rem;  /* responsive/line hight/heading/h4 */
+  --leading-heading-h5: 1.125rem;  /* responsive/line hight/heading/h5 */
+  --text-body-lg: 1rem;  /* responsive/fontsize/body/lg */
+  --text-body-md: 0.875rem;  /* responsive/fontsize/body/md */
+  --text-body-sm: 0.75rem;  /* responsive/fontsize/body/sm */
+  --text-heading-h1: 1.75rem;  /* responsive/fontsize/heading/h1 */
+  --text-heading-h2: 1.5rem;  /* responsive/fontsize/heading/h2 */
+  --text-heading-h3: 1.25rem;  /* responsive/fontsize/heading/h3 */
+  --text-heading-h4: 1rem;  /* responsive/fontsize/heading/h4 */
+  --text-heading-h5: 0.875rem;  /* responsive/fontsize/heading/h5 */
+  --paragraph-body-lg: 1rem;  /* responsive/paraghraph spacing/body/lg */
+  --paragraph-body-md: 0.75rem;  /* responsive/paraghraph spacing/body/md */
+  --paragraph-body-sm: 0.75rem;  /* responsive/paraghraph spacing/body/sm */
+  --paragraph-heading-h1: 1.75rem;  /* responsive/paraghraph spacing/heading/h1 */
+  --paragraph-heading-h2: 1.5rem;  /* responsive/paraghraph spacing/heading/h2 */
+  --paragraph-heading-h3: 1.25rem;  /* responsive/paraghraph spacing/heading/h3 */
+  --paragraph-heading-h4: 1rem;  /* responsive/paraghraph spacing/heading/h4 */
+  --paragraph-heading-h5: 0.75rem;  /* responsive/paraghraph spacing/heading/h5 */
+  --space-3xs: var(--scale-50);  /* responsive/spacing/3xs */
+  --space-2xs: var(--scale-100);  /* responsive/spacing/2xs */
+  --space-xs: var(--scale-200);  /* responsive/spacing/xs */
+  --space-sm: var(--scale-300);  /* responsive/spacing/sm */
+  --space-md: var(--scale-400);  /* responsive/spacing/md */
+  --space-lg: var(--scale-600);  /* responsive/spacing/lg */
+  --space-xl: var(--scale-800);  /* responsive/spacing/xl */
+  --space-2xl: var(--scale-1200);  /* responsive/spacing/2xl */
+  --space-3xl: var(--scale-1600);  /* responsive/spacing/3xl */
+}
+
